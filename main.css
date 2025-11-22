@@ -3,3 +3,19 @@ html {
 }
 
 /* Add more CSS here! */
+h3 {
+    font-size: 30px;
+}
+
+#main-title {
+    font-size: 40px;
+}
+
+.ingredients, h3 {
+    color: purple
+}
+
+.steps {
+    color: blue
+}
+
